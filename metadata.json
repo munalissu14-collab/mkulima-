@@ -1,0 +1,6 @@
+{
+  "name": "MkulimaVerify",
+  "description": "Digital Agricultural Identity, Farm Mapping & Farmer Verification Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
